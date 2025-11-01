@@ -1,0 +1,137 @@
+{
+  "age": {
+    "type": "numeric",
+    "min": 29.0,
+    "max": 77.0,
+    "mean": 53.6675,
+    "std": 8.497761102196272
+  },
+  "sex": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.6625,
+    "std": 0.47285700798444347,
+    "unique": [
+      0.0,
+      1.0
+    ]
+  },
+  "chest_pain_type": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 3.0,
+    "mean": 1.7125,
+    "std": 1.0343325142332132,
+    "unique": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ]
+  },
+  "resting_blood_pressure": {
+    "type": "numeric",
+    "min": 94.0,
+    "max": 174.0,
+    "mean": 123.63,
+    "std": 16.546392356039426
+  },
+  "cholesterol": {
+    "type": "numeric",
+    "min": 126.0,
+    "max": 336.0,
+    "mean": 216.6275,
+    "std": 41.32818340733113
+  },
+  "fasting_blood_sugar": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.14,
+    "std": 0.34698703145794946,
+    "unique": [
+      0.0,
+      1.0
+    ]
+  },
+  "resting_ecg": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 2.0,
+    "mean": 0.53,
+    "std": 0.5330103188494572,
+    "unique": [
+      0.0,
+      1.0,
+      2.0
+    ]
+  },
+  "exercise_induced_angina": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.2925,
+    "std": 0.45491070552362245,
+    "unique": [
+      0.0,
+      1.0
+    ]
+  },
+  "st_depression": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 4.9,
+    "mean": 0.7532499999999999,
+    "std": 0.7718739777321165
+  },
+  "st_slope": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 2.0,
+    "mean": 1.1775,
+    "std": 0.6449757747388656,
+    "unique": [
+      0.0,
+      1.0,
+      2.0
+    ]
+  },
+  "num_major_vessels": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 3.0,
+    "mean": 0.6775,
+    "std": 0.887971705630309,
+    "unique": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ]
+  },
+  "thalassemia": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 3.0,
+    "mean": 1.925,
+    "std": 0.6887488656977956,
+    "unique": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ]
+  },
+  "heart_disease": {
+    "type": "numeric",
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.555,
+    "std": 0.4969657935914704,
+    "unique": [
+      0.0,
+      1.0
+    ]
+  }
+}
